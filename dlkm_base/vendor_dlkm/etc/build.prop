@@ -1,0 +1,23 @@
+####################################
+# from generate-common-build-props
+# These properties identify this partition image.
+####################################
+ro.product.vendor_dlkm.brand=OnePlus
+ro.product.vendor_dlkm.device=OP5CF9L1
+ro.product.vendor_dlkm.manufacturer=OnePlus
+ro.product.vendor_dlkm.model=PJE110
+ro.product.vendor_dlkm.name=PJE110
+ro.vendor_dlkm.build.date=Fri Nov 27 00:03:56 UTC 2026
+ro.vendor_dlkm.build.date.utc=1795737836
+ro.vendor_dlkm.build.fingerprint=OnePlus/PJE110/OP5CF9L1:16/TP1A.220905.001/U.c18fa1_1a6b5b6_19412fa:user/release-keys
+ro.vendor_dlkm.build.id=CP2A.260605.016
+ro.vendor_dlkm.build.uuid=_VEYELpRfy4JgcwnKd5EV6oKB_AygkuPaUmsSanvaZQ
+ro.vendor_dlkm.build.tags=release-keys
+ro.vendor_dlkm.build.type=userdebug
+ro.vendor_dlkm.build.version.incremental=c25aa72a22
+ro.vendor_dlkm.build.version.release=17
+ro.vendor_dlkm.build.version.release_or_codename=17
+ro.vendor_dlkm.build.version.sdk=37
+ro.vendor_dlkm.build.version.sdk_full=37.0
+# end of file
+
