@@ -1,0 +1,86 @@
+# SPDX-License-Identifier: GPL-2.0
+
+menu "Aston external modules"
+
+config GH_ARM64_DRV
+	tristate "Gunyah ARM64 driver"
+
+config GH_DBL
+	tristate "Gunyah doorbell"
+
+config GH_IRQ_LEND
+	tristate "Gunyah interrupt lending"
+
+config GH_MEM_NOTIFIER
+	tristate "Gunyah memory notifier"
+
+config GH_MSGQ
+	tristate "Gunyah message queue"
+
+config GH_RM_DRV
+	tristate "Gunyah resource manager"
+
+config GH_VIRT_WATCHDOG
+	tristate "Gunyah virtual watchdog"
+
+config OPLUS_FEATURE_OLC
+	tristate "oplus exception logging"
+
+config OPLUS_FEATURE_OPROJECT
+	tristate "oplus project information"
+
+config QCOM_DCVS
+	tristate "Qualcomm DCVS"
+
+config QCOM_DCVS_FP
+	tristate "Qualcomm DCVS fast path"
+
+config QCOM_DEBUG_SYMBOL
+	tristate "Qualcomm debug symbol provider"
+
+config QCOM_IOMMU_UTIL
+	tristate "Qualcomm IOMMU utilities"
+
+config QCOM_LAZY_MAPPING
+	tristate "Qualcomm lazy DMA mapping"
+
+config QCOM_LLCC_PMU
+	tristate "Qualcomm LLCC PMU"
+
+config QCOM_MEMORY_DUMP_V2
+	tristate "Qualcomm memory dump"
+
+config QCOM_MEM_BUF
+	tristate "Qualcomm memory buffer"
+
+config QCOM_MEM_BUF_MSGQ
+	tristate "Qualcomm memory buffer message queue"
+
+config QCOM_MINIDUMP
+	tristate "Qualcomm minidump"
+
+config QCOM_PANEL_EVENT_NOTIFIER
+	tristate "Qualcomm panel event notifier"
+
+config QCOM_PMU_LIB
+	tristate "Qualcomm PMU helpers"
+
+config QCOM_RAMDUMP
+	tristate "Qualcomm ramdump"
+
+config QCOM_SECURE_BUFFER
+	tristate "Qualcomm secure buffer"
+
+config QCOM_VA_MINIDUMP
+	tristate "Qualcomm virtual-address minidump"
+
+config QCOM_WDT_CORE
+	tristate "Qualcomm watchdog core"
+
+config QTI_THERMAL_MINIDUMP
+	tristate "Qualcomm thermal minidump"
+
+config TOUCHPANEL_NOTIFY
+	tristate "Touchpanel event notifier"
+
+endmenu

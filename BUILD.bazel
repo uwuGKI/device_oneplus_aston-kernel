@@ -224,7 +224,12 @@ kernel_build(
     module_outs = get_gki_modules_list("arm64") +
                   get_kunit_modules_list("arm64") +
                   _ASTON_IN_TREE_MODULES,
-    pre_defconfig_fragments = [":aston_gki.fragment", ":local_modules.fragment"],
+    kconfig_ext = "Kconfig.ext",
+    pre_defconfig_fragments = [
+        ":aston_gki.fragment",
+        ":aston_vendor_modules.fragment",
+        ":local_modules.fragment",
+    ],
     post_defconfig_fragments = [":aston_board.fragment"],
     strip_modules = True,
     trim_nonlisted_kmi = False,
