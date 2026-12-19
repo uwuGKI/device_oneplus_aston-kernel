@@ -31,7 +31,6 @@ hwkm.ko
 device_info.ko
 msm_drm.ko
 oplus_sensor.ko
-kernel_fb.ko
 oplus_bsp_sensor_feedback.ko
 ssc_interact.ko
 olc.ko
